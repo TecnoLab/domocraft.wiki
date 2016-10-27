@@ -9,3 +9,8 @@
 ## Material para el domo:
 
 * Listones de madera de 10mm de diámetro (¿Dónde comprar?)
+
+## Cálculos:
+
+* Icosaedro 2V/L2
+* [Calculadora](https://simplydifferently.org/Geodesic_Dome_Notes?page=3#2V/L2)
