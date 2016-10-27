@@ -30,4 +30,6 @@ Hay que encontrar listos de madera de haya de 10mm de diámetro y longitudes may
 Con esta opción nos valdrían listones de 1m, que son más estándares
 
 ### Tiendas de listones de madera
-* Leroy Merlin: Tine listones de 1m x 10mm: 
+* Leroy Merlin: Tine [listones de 1m x 10mm](http://www.leroymerlin.es/fp/14122451/varilla-varilla-de-haya-largo-1-m?pathFamilaFicha=4601)
+
+
