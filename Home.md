@@ -31,5 +31,6 @@ Con esta opción nos valdrían listones de 1m, que son más estándares
 
 ### Tiendas de listones de madera
 * Leroy Merlin: Tine [listones de 1m x 10mm](http://www.leroymerlin.es/fp/14122451/varilla-varilla-de-haya-largo-1-m?pathFamilaFicha=4601)
+* Para el reto Clonewars 2012, Cole las compró en el CBM de vicálvaro (no tenían en tienda. Las tuvieron que pedir al proveedor)
 
 
