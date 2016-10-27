@@ -9,6 +9,7 @@
 ## Material para el domo:
 
 * Listones de madera de 10mm de diámetro (¿Dónde comprar?)
+* 26 connectors (20 x 6-way, 6 x 5-wa
 
 ## Cálculos:
 
