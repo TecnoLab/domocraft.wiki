@@ -15,3 +15,10 @@
 
 * Icosaedro 2V/L2
 * [Calculadora](https://simplydifferently.org/Geodesic_Dome_Notes?page=3#2V/L2)
+* Según espacio: diámetro aprox. de 3.5m --> 1.75m de altura
+* Listones:
+** A: 956mm x 30
+** B: 1081mm x 35
+
+Hay que encontrar listos de madera de haya de 10mm de diámetro y longitudes mayores de 1m para poder cortarlos
+
