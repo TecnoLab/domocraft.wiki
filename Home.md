@@ -22,3 +22,9 @@
 
 Hay que encontrar listos de madera de haya de 10mm de diámetro y longitudes mayores de 1m para poder cortarlos
 
+### Opción 2:
+* Diámetro de 3.236. Da una altura de 1.62m
+* Tamaño listones: 
+ * A: 884mm x 30
+ * B: 1m x 35
+Con esta opción nos valdrían listones de 1m, que son más estándares
