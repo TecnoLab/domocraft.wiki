@@ -10,7 +10,9 @@ Los domos son **cúpulas geodésicas**, construidas a partir de listones y pieza
 
 Esas piezas se han rediseñado con la herramienta **FreeCAD** y se ha creado un **modelo 3D del domo**, del tipo **Icosaedro 2V/2L**, para que sirva de documentación y así poder estudiarlo, realizar mediciones, etc.
 
-## Modelo alámbrico
+## Modelo alámbrico o geométrico
+
+El modelo geométrico está formado por líneas unidas. Permite realizar mediciones fácilmente, y comprender las propiedades geométricas del domo. Hay dos tipos de segmentos, A y B. Los de tipo A se muestran en Azul y los de tipo B en Blanco
 
 ![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-06.png)
 
