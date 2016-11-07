@@ -26,6 +26,8 @@ En este modelo se muestran las caras que componen el domo. Permite ver muy rápi
 
 En este modelo se muestra el domo construido con las **piezas imprimibles en 3D** y **listones cilíndricos**. Todas los elementos tienen espesor, a diferencia de los anteriores
 
+![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-12.png)
+
 # Autor
 
 ![](https://github.com/TecnoLab/Objetos-3D/raw/master/wiki/LogoTecnolab.png)
