@@ -28,7 +28,7 @@ En este modelo se muestra el domo construido con las **piezas imprimibles en 3D*
 
 ![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-12.png)
 
-| ![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-02.png) | Hola
+| [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-02.png|width=300px]] | Hola
 |-------|------
 
 
