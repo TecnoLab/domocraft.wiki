@@ -6,7 +6,7 @@ Diseños 3D y documentación para el **proyecto Domocraft** del programa [#Break
 
 ## Introducción
 
-TODO
+Los domos son **cúpulas geodésicas**, construidas a partir de listones y piezas de unión. Son escalables y fáciles de construir. El usuario [EFFALO](http://www.thingiverse.com/EFFALO/about) creó las primeras [piezas impresas en 3D para construir un domo](http://www.thingiverse.com/thing:8985)
 
 # Autor
 
