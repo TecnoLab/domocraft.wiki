@@ -16,7 +16,11 @@ El modelo geométrico está formado por líneas unidas. Permite realizar medicio
 
 ![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-06.png)
 
+## Modelo de superficies
 
+En este modelo se muestran todos los planos inclinados que forman el domo. Permite ver muy rápidamente las construcciones geométricas: **Triángulos**, **Pentágonos** y **hexágonos**
+
+![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-04.png)
 
 # Autor
 
