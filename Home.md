@@ -80,7 +80,7 @@ Esta calculadora es muy útil. Nos permite determinar las dimensiones de las var
 
 [Pinchar en este enlace para acceder a la calculadora](https://simplydifferently.org/Geodesic_Dome_Notes?page=3#2V/L2)
 
-Localizar la parte que pone 
+Localizar la parte que pone **2V Icosahedron Dome Calculator**. Ahí ponemos el **diámetro del domo** en **d** y en el **parámetro lhole** el valor **0.022** (es la distancia del final de la varilla al centro del nodo, en las piezas impresas)
 
 ![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-16.png)
 
