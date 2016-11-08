@@ -109,7 +109,7 @@ La calculadora nos devuelve la **altura del domo** (h), y el **tamaño de las va
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() |  Fichero fuente, en **FreeCAD**  |
+| [domo-3D.fcstd](https://github.com/TecnoLab/domocraft/raw/master/domo-3D.fcstd) |  Domo en 3D. Modelo geométrico, de superficies y constructivo. Fichero fuente, en **FreeCAD**  |
 | []() |  Fichero fuente, en **FreeCAD**  |
 | []() |  Fichero fuente, en **FreeCAD**  |
 | []() |  Fichero fuente, en **FreeCAD**  |
