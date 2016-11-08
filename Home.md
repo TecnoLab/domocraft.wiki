@@ -92,7 +92,20 @@ La calculadora nos devuelve la **altura del domo** (h), y el **tamaño de las va
 
 ## Montaje del domo
 
-TODO
+Esta es la planta de referencia:
+
+![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-17.png)
+
+Para montar el domo seguimos estos pasos:
+
+|  Imagen  |  Descripción |
+|----------|--------------|
+| [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-18.png|width=300px]] | **Paso 1**: Montaje de la clave. Es la parte superior del domo, que se coloca al final para completarlo  |
+| [[|width=300px]] |  |
+| [[|width=300px]] |  |
+| [[|width=300px]] |  |
+
+
 
 ## Descarga de Piezas y ficheros
 
