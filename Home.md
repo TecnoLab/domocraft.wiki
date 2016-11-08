@@ -84,6 +84,16 @@ Localizar la parte que pone **2V Icosahedron Dome Calculator**. Ahí ponemos el 
 
 ![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-16.png)
 
+La calculadora nos devuelve la **altura del domo** (h), y el **tamaño de las varillas** de madera (Alath y Blath)
+
+## Descarga de Piezas y ficheros
+
+TODO
+
+## Fotos
+
+TODO
+
 # Autor
 
 ![](https://github.com/TecnoLab/Objetos-3D/raw/master/wiki/LogoTecnolab.png)
