@@ -100,7 +100,7 @@ La calculadora nos devuelve la **altura del domo** (h), y el **tamaño de las va
 | [strutcap.fcstd](https://github.com/TecnoLab/domocraft/raw/master/strutcap.fcstd) | Tetón. Fichero fuente, en **FreeCAD**  |
 | [hub-5.stl](https://github.com/TecnoLab/domocraft/raw/master/stl/hub-5.stl) |  Nodo pentagonal. Fichero para imprimir, **STL**  |
 | [hub-6.stl](https://github.com/TecnoLab/domocraft/raw/master/stl/hub-6.stl) |  Nodo hexagonal. Fichero para imprimir, **STL** |
-| []() |  Fichero fuente, en **FreeCAD**  |
+| [strutcap.stl](https://github.com/TecnoLab/domocraft/raw/master/stl/strutcap.stl) |  Tetón. Fichero para imprimir, **STL** |
 | []() |  Fichero fuente, en **FreeCAD**  |
 | []() |  Fichero fuente, en **FreeCAD**  |
 | []() |  Fichero fuente, en **FreeCAD**  |
