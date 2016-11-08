@@ -78,9 +78,11 @@ Los **elementos necesarios** son:
 
 Esta calculadora es muy útil. Nos permite determinar las dimensiones de las varillas de tipo A y B para construir el domo de las dimensiones que queramos.
 
-[Pinchar en este enlace para acceder a la calculadora]()
+[Pinchar en este enlace para acceder a la calculadora](https://simplydifferently.org/Geodesic_Dome_Notes?page=3#2V/L2)
 
+Localizar la parte que pone 
 
+![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-16.png)
 
 # Autor
 
