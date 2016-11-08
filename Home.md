@@ -32,17 +32,30 @@ En este modelo se muestra el domo construido con las **piezas imprimibles en 3D*
 
 ![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-12.png)
 
-Se utilizan **2 tipos de piezas** para las uninones: **Nodo pentagonal** (Piezas roja) y **Nodo hexagonal** (Piezas verdes). Los **listones cilíndricos** de madera tienen 10mm de diámetro. En estas figuras se muestran los detalles de los dos tipos de nodos:
+Se utilizan **2 tipos de piezas** para las uninones: **Nodo pentagonal** (Piezas roja) y **Nodo hexagonal** (Piezas verdes). Ambos tienen unos huecos esféricos, de 20mm de diámetro
+
+| [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-09.png|width=300px]] | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-10.png|width=300px]]
+|------------------|-----------------
+
+En ellos se encajan unos **tetones con cabeza esférica**:
+
+![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-11.png)
+
+Como aristas del domo, se usan **listones cilíncricos** de madera de Haya de **10mm de diámetro**. En cada extremo se acopla un tetón. Se unen mediante un **tornillo M3x10** que hace de prisionero. Cada tetón lleva empotrada una **tuerca M3** para atornillar el prisionero:
+
+TODO
+
+
+En estas figuras se muestran los detalles de los dos tipos de nodos:
 
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-02.png|width=300px]] | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-13.png|width=300px]]
 |-------|------
 
 En los **nodos pentagonales** confluyen **5 listones de tipo A**, y en los **nodos hexagonales 2 de tipo A** y **4 de tipo B**.
 
-Detalle de los **nodos pentagonales y hexagonales**:
 
-| [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-09.png|width=300px]] | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-10.png|width=300px]]
-|------------------|-----------------
+
+En ellos se insertan unos tetones, formando una 
 
 ## Listado de materiales
 
