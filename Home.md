@@ -92,7 +92,25 @@ La calculadora nos devuelve la **altura del domo** (h), y el **tamaño de las va
 
 ## Descarga de Piezas y ficheros
 
-TODO
+### Piezas imprimibles
+
+| Fichero       | Descripción |
+| ------------- |-------------|
+| []() |  Fichero fuente, en **FreeCAD**  |
+| []() |  Fichero fuente, en **FreeCAD**  |
+| []() |  Fichero fuente, en **FreeCAD**  |
+| []() |  Fichero fuente, en **FreeCAD**  |
+| []() |  Fichero fuente, en **FreeCAD**  |
+
+### Ensamblaje del domo en 3D
+
+| Fichero       | Descripción |
+| ------------- |-------------|
+| []() |  Fichero fuente, en **FreeCAD**  |
+| []() |  Fichero fuente, en **FreeCAD**  |
+| []() |  Fichero fuente, en **FreeCAD**  |
+| []() |  Fichero fuente, en **FreeCAD**  |
+| []() |  Fichero fuente, en **FreeCAD**  |
 
 ## Fotos
 
