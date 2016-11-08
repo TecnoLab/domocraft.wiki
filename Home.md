@@ -90,6 +90,10 @@ Localizar la parte que pone **2V Icosahedron Dome Calculator**. Ahí ponemos el 
 
 La calculadora nos devuelve la **altura del domo** (h), y el **tamaño de las varillas** de madera (Alath y Blath)
 
+## Montaje del domo
+
+TODO
+
 ## Descarga de Piezas y ficheros
 
 ### Piezas imprimibles
