@@ -105,7 +105,7 @@ Este es el **plano de referencia para su construcción** (Planta: vista superior
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-20.png|width=300px]] | **Paso 3**: Montar 5 triángulos equiláteros alternos, usando las varillas largas. En su vértice más cercano al centro del domo se colocan conectores hexagonales |
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-21.png|width=300px]] | **Paso 4**: Montar 5 triángulos isósceles, con las varillas cortas, alternados entre los triángulos anteriores  |
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-22.png|width=300px]] | **Paso 5**: Formar el decágono uniendo los vértices interiores de los triángulos anteriores. Con este terminamos el primer nivel de altura |
-| [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-23.png|width=300px]] | **Paso 6**: Conectar 5 varillas en las piezas pentagonales |
+| [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-23.png|width=300px]] | **Paso 6**: Conectar 5 varillas cortas en las piezas pentagonales |
 | [[|width=300px]] |  |
 | [[|width=300px]] |  |
 | [[|width=300px]] |  |
