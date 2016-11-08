@@ -4,11 +4,15 @@
 
 Diseños 3D y documentación para el **proyecto Domocraft** del programa [#Breakers](http://www.fundacionorange.es/fablabs/breakers/) de la **Fundación Orange**
 
+[Acceso al repositorio con los ficheros](https://github.com/TecnoLab/domocraft)
+
 ## Introducción
 
 Los domos son **cúpulas geodésicas**, construidas a partir de listones y piezas de unión. Son escalables y fáciles de construir. El usuario [EFFALO](http://www.thingiverse.com/EFFALO/about) creó las primeras [piezas impresas en 3D para construir un domo](http://www.thingiverse.com/thing:8985)
 
 Esas piezas se han rediseñado con la herramienta **FreeCAD** y se ha creado un **modelo 3D del domo**, del tipo **Icosaedro 2V/2L**, para que sirva de documentación y así poder estudiarlo, realizar mediciones, etc.
+
+Con estas piezas no solo se puede hacer el domo Icosaedro 2V/2L, sino **muchísimas otras construcciones**, ya que se trata de **piezas articuladas**. Así, podemos hacer objetos como **sólidos platónicos** (tetraedro, cubo, octaedro, dodecaedro, icosaedro), diferentes modelos de **cúpulas geodésicas**, o cualquier otra estructura que nos inventemos
 
 ## Modelos 3D de la cúpula geodésica tipo Icosaedro 2V/2L
 
