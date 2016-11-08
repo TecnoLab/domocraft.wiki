@@ -92,11 +92,11 @@ La calculadora nos devuelve la **altura del domo** (h), y el **tamaño de las va
 
 ## Montaje del domo
 
-Esta es la planta de referencia:
+Este es el **plano de referencia para su construcción** (Planta: vista superior):
 
 ![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-17.png)
 
-Para montar el domo seguimos estos pasos:
+**Para montar el domo seguimos estos pasos**:
 
 |  Imagen  |  Descripción |
 |----------|--------------|
