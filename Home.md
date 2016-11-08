@@ -107,11 +107,8 @@ Este es el **plano de referencia para su construcción** (Planta: vista superior
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-22.png|width=300px]] | **Paso 5**: Formar el decágono uniendo los vértices interiores de los triángulos anteriores. Con este terminamos el primer nivel de altura |
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-23.png|width=300px]] | **Paso 6**: Conectar 5 varillas cortas en las piezas pentagonales |
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-24.png|width=300px]] | **Paso 7**: Completar los perímetros de los pentágonos laterales con 10 varillas largas  |
-| [[|width=300px]] |  |
-| [[|width=300px]] |  |
-| [[|width=300px]] |  |
-
-
+| [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-25.png|width=300px]] | **Paso 8**: Cerrar el nivel 2 haciendo el perímetro del pentágono horizontal con 5 varillas largas  |
+| [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-17.png|width=300px]] | **Paso 9**: Terminar el domo conectando la clave hecha en el paso 1 |
 
 ## Descarga de Piezas y ficheros
 
@@ -135,6 +132,7 @@ Este es el **plano de referencia para su construcción** (Planta: vista superior
 | [domo-3D.fcstd](https://github.com/TecnoLab/domocraft/raw/master/domo-3D.fcstd) |  Domo en 3D. Modelo geométrico, de superficies y constructivo. Fichero fuente, en **FreeCAD**  |
 | [Domo-3D.step](https://github.com/TecnoLab/domocraft/raw/master/step/Domo-3D.step) |  Domo en 3D. Modelo de montaje. Fichero en **STEP**  |
 | [Domo-3D.stl](https://github.com/TecnoLab/domocraft/raw/master/stl/Domo-3D.stl) |  Domo en 3D. Modelo de montaje. Fichero en **STL** |
+| [planta-domo-1.svg](https://github.com/TecnoLab/domocraft/raw/master/svg/planta-domo-1.svg) | Plano de referencia para el montaje (Planta). Formato SVG
 
 ## Fotos
 
