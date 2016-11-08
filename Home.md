@@ -103,7 +103,7 @@ Este es el **plano de referencia para su construcción** (Planta: vista superior
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-18.png|width=300px]] | **Paso 1**: Montaje de la clave. Es la parte superior del domo, que se coloca al final para completarlo  |
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-19.png|width=300px]] | **Paso 2**: Montaje del perímetro. Es un decágono, situado en el suelo, usando los conectores hexagonales para las uniones de las varillas largas |
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-20.png|width=300px]] | **Paso 3**: Montar 5 triángulos equiláteros alternos, usando las varillas largas. En su vértice más cercano al centro del domo se colocan conectores hexagonales |
-| [[|width=300px]] |  |
+| [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-21.png|width=300px]] | **Paso 4**: Montar 5 triángulos isósceles, con las varillas cortas, alternados entre los triángulos anteriores  |
 | [[|width=300px]] |  |
 | [[|width=300px]] |  |
 | [[|width=300px]] |  |
