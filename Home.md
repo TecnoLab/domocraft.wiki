@@ -39,7 +39,14 @@ Se utilizan **2 tipos de piezas** para las uninones: **Nodo pentagonal** (Piezas
 
 En los **nodos pentagonales** confluyen **5 listones de tipo A**, y en los **nodos hexagonales 2 de tipo A** y **4 de tipo B**.
 
+Detalle de los **nodos pentagonales y hexagonales**:
+
+| [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-09.png|width=300px]] | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-10.png|width=300px]]
+|------------------|-----------------
+
 ## Listado de materiales
+
+Todo el listado de materiales
 
 # Autor
 
