@@ -96,6 +96,9 @@ La calculadora nos devuelve la **altura del domo** (h), y el **tamaño de las va
 
 | Fichero       | Descripción |
 | ------------- |-------------|
+| [hubs.fcstd](https://github.com/TecnoLab/domocraft/raw/master/hubs.fcstd) |  Nodos pentagonales y hexagonales. Fichero fuente, en **FreeCAD**  |
+| [strutcap.fcstd](https://github.com/TecnoLab/domocraft/raw/master/strutcap.fcstd) | Tetón. Fichero fuente, en **FreeCAD**  |
+| []() |  Fichero fuente, en **FreeCAD**  |
 | []() |  Fichero fuente, en **FreeCAD**  |
 | []() |  Fichero fuente, en **FreeCAD**  |
 | []() |  Fichero fuente, en **FreeCAD**  |
