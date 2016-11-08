@@ -60,17 +60,19 @@ Todo el **listado de materiales** se encuentra en el propio archivo de FreeCAD:
 ![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-08.png)
 
 Los **elementos necesarios** son:
-* Piezas impresas en 3D:
+* **Piezas impresas en 3D**:
  * Nodos pentagonales: 6
  * Nodos Hexagonales: 20
  * Tetones: 130
-* Tornillería:
+
+* **Tornillería**:
  * Tornillos M3 x 10mm: 130
  * Tuercas M3: 130
-* Varillas de madera de Haya de 10mm:
+
+* **Varillas de madera** de Haya de 10mm:
  * Tipo A: 30
  * Tipo B: 35
- * Las longitudes de estas varillas depende del tamaño que se quiera para el domo. Sus dimensiones se obtienen usando la calculadora de domos
+ * Las **longitudes** de estas varillas depende del tamaño que se quiera para el domo. Sus dimensiones se obtienen usando la **calculadora de domos**
 
 # Autor
 
