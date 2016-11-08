@@ -74,6 +74,14 @@ Los **elementos necesarios** son:
  * Tipo B: 35
  * Las **longitudes** de estas varillas depende del tamaño que se quiera para el domo. Sus dimensiones se obtienen usando la **calculadora de domos**
 
+## Calculadora de domos
+
+Esta calculadora es muy útil. Nos permite determinar las dimensiones de las varillas de tipo A y B para construir el domo de las dimensiones que queramos.
+
+[Pinchar en este enlace para acceder a la calculadora]()
+
+
+
 # Autor
 
 ![](https://github.com/TecnoLab/Objetos-3D/raw/master/wiki/LogoTecnolab.png)
