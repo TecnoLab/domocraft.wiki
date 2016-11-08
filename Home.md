@@ -10,19 +10,23 @@ Los domos son **cúpulas geodésicas**, construidas a partir de listones y pieza
 
 Esas piezas se han rediseñado con la herramienta **FreeCAD** y se ha creado un **modelo 3D del domo**, del tipo **Icosaedro 2V/2L**, para que sirva de documentación y así poder estudiarlo, realizar mediciones, etc.
 
-## Modelo alámbrico o geométrico
+## Modelos 3D de la cúpula geodésica tipo Icosaedro 2V/2L
+
+Modelos 3D en FreeCAD del domo, para entender sus **propiedades geométricas y constructivas**. Como ejemplo, se ha usado un domo de **4 metros de diámetro** (y 2m de altura). Para construir domos de otros diámetros sólo hay que **modificar la longitud de los segmentos de unión**
+
+### Modelo alámbrico o geométrico
 
 El modelo geométrico está formado por líneas unidas. Permite realizar mediciones fácilmente, y comprender las propiedades geométricas del domo. Hay dos tipos de segmentos, **A** y **B**. Los de **tipo A** se muestran en **Azul** y los de **tipo B** en **Blanco**
 
 ![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-06.png)
 
-## Modelo de superficies
+### Modelo de superficies
 
 En este modelo se muestran las caras que componen el domo. Permite ver muy rápidamente las construcciones geométricas: **Triángulos**, **Pentágonos** y **hexágonos**
 
 ![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-04.png)
 
-## Modelo de construcción
+### Modelo de construcción
 
 En este modelo se muestra el domo construido con las **piezas imprimibles en 3D** y **listones cilíndricos**. Todas los elementos tienen espesor, a diferencia de los anteriores
 
@@ -35,6 +39,7 @@ Se utilizan **2 tipos de piezas** para las uninones: **Nodo pentagonal** (Piezas
 
 En los **nodos pentagonales** confluyen **5 listones de tipo A**, y en los **nodos hexagonales 2 de tipo A** y **4 de tipo B**.
 
+## Listado de materiales
 
 # Autor
 
