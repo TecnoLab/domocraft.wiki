@@ -28,10 +28,12 @@ En este modelo se muestra el domo construido con las **piezas imprimibles en 3D*
 
 ![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-12.png)
 
-Se utilizan **2 tipos de piezas** para las uninones: **concentrador pentagonal** (Piezas roja) y **concentrador hexagonal** (Piezas verdes). Los **listones cilíndricos** de madera tienen 10mm de diámetro. En estas figuras se muestran los detalles de los dos tipos de nodos:
+Se utilizan **2 tipos de piezas** para las uninones: **Nodo pentagonal** (Piezas roja) y **Nodo hexagonal** (Piezas verdes). Los **listones cilíndricos** de madera tienen 10mm de diámetro. En estas figuras se muestran los detalles de los dos tipos de nodos:
 
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-02.png|width=300px]] | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-13.png|width=300px]]
 |-------|------
+
+En los **nodos pentagonales** confluyen **5 listones de tipo A**, y en los **nodos hexagonales 2 de tipo A** y **4 de tipo B**.
 
 
 # Autor
