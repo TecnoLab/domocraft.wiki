@@ -155,3 +155,7 @@ TODO
 
 Las piezas del domo son un rediseño en **FreeCAD** de las [piezas domekit](http://www.thingiverse.com/thing:8985) creadas por [EFFALO](http://www.thingiverse.com/EFFALO/about)
 
+# Enlaces
+
+* [Pieza en Youmagine]()
+* [Freecad](http://www.freecadweb.org/)
