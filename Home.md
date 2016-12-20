@@ -157,5 +157,5 @@ Las piezas del domo son un rediseño en **FreeCAD** de las [piezas domekit](http
 
 # Enlaces
 
-* [Pieza en Youmagine]()
+* [Domo en Youmagine]()
 * [Freecad](http://www.freecadweb.org/)
