@@ -141,8 +141,8 @@ Este es el **plano de referencia para su construcción** (Planta: vista superior
 |-----|-----|
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-03.jpg|width=400px]]    | [[https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-04.jpg|width=400px]] |
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-05.jpg|width=400px]]    | [[https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-06.jpg|width=400px]] |
-| [[|width=400px]]    | [[|width=400px]] |
-| [[|width=400px]]    | [[|width=400px]] |
+| [[https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-07.jpg|width=400px]]    | [[https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-08.jpg|width=400px]] |
+| [[https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-09.jpg|width=400px]]    | [[https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-10.jpg|width=400px]] |
 | [[|width=400px]]    | [[|width=400px]] |
 | [[|width=400px]]    | [[|width=400px]] |
 | [[|width=400px]]    | [[|width=400px]] |
