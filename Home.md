@@ -146,7 +146,7 @@ Cerrar el nivel 2 haciendo el perímetro del pentágono horizontal con 5 varilla
 
 ![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-25.png)
 
-### Paso 9: 
+### Paso 9: Colocar la clave
 
 Terminar el domo conectando la clave hecha en el paso 1
 
