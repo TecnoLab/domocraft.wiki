@@ -98,6 +98,12 @@ Este es el **plano de referencia para su construcción** (Planta: vista superior
 
 **Para montar el domo seguimos estos pasos**:
 
+### Paso 1: Montaje de la clave
+
+Es la parte superior del domo, que se coloca al final para completarlo
+
+![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-18.png)
+
 |  Imagen  |  Descripción |
 |----------|--------------|
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-18.png|width=300px]] | **Paso 1**: Montaje de la clave. Es la parte superior del domo, que se coloca al final para completarlo  |
