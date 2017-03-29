@@ -116,9 +116,14 @@ Montar 5 triángulos equiláteros alternos, usando las varillas largas. En su v�
 
 ![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-20.png)
 
+### Paso 4: Montaje del nivel 1-2
+
+Montar 5 triángulos isósceles, con las varillas cortas, alternados entre los triángulos anteriores
+
+![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-21.png)
+
 |  Imagen  |  Descripción |
 |----------|--------------|
-| [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-21.png|width=300px]] | **Paso 4**: Montar 5 triángulos isósceles, con las varillas cortas, alternados entre los triángulos anteriores  |
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-22.png|width=300px]] | **Paso 5**: Formar el decágono uniendo los vértices interiores de los triángulos anteriores. Con este terminamos el primer nivel de altura |
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-23.png|width=300px]] | **Paso 6**: Conectar 5 varillas cortas en las piezas pentagonales |
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-24.png|width=300px]] | **Paso 7**: Completar los perímetros de los pentágonos laterales con 10 varillas largas  |
