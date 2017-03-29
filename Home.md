@@ -134,6 +134,7 @@ Este es el **plano de referencia para su construcción** (Planta: vista superior
 | [Domo-3D.stl](https://github.com/TecnoLab/domocraft/raw/master/stl/Domo-3D.stl) |  Domo en 3D. Modelo de montaje. Fichero en **STL** |
 | [planta-domo-1.svg](https://github.com/TecnoLab/domocraft/raw/master/svg/planta-domo-1.svg) | Plano de referencia para el montaje (Planta). Formato SVG
 | [planta-domo-1.pdf](https://github.com/TecnoLab/domocraft/raw/master/svg/planta-domo-1.pdf) | Plano de referencia para el montaje (Planta). Formato PDF
+| [Pasos-montaje-domo.pdf](https://github.com/TecnoLab/domocraft/raw/master/pdf/Pasos-montaje-domo.pdf) | **Guía con los pasos para el montaje del domo** (PDF)
 
 ## Fotos
 
