@@ -110,21 +110,26 @@ Es un decágono (10 lados), situado en el suelo, usando los conectores hexagonal
 
 ![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-19.png)
 
-### Paso 3: Montaje del nivel 1-1
+### Paso 3: Montaje del nivel 1 (I)
 
 Montar 5 triángulos equiláteros alternos, usando las varillas largas. En su vértice más cercano al centro del domo se colocan conectores hexagonales
 
 ![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-20.png)
 
-### Paso 4: Montaje del nivel 1-2
+### Paso 4: Montaje del nivel 1 (II)
 
 Montar 5 triángulos isósceles, con las varillas cortas, alternados entre los triángulos anteriores
 
 ![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-21.png)
 
+### Paso 5: Montaje del nivel 1 (III)
+
+Formar el decágono uniendo los vértices interiores de los triángulos anteriores. Con este terminamos el primer nivel de altura
+
+![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-22.png)
+
 |  Imagen  |  Descripción |
 |----------|--------------|
-| [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-22.png|width=300px]] | **Paso 5**: Formar el decágono uniendo los vértices interiores de los triángulos anteriores. Con este terminamos el primer nivel de altura |
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-23.png|width=300px]] | **Paso 6**: Conectar 5 varillas cortas en las piezas pentagonales |
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-24.png|width=300px]] | **Paso 7**: Completar los perímetros de los pentágonos laterales con 10 varillas largas  |
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-25.png|width=300px]] | **Paso 8**: Cerrar el nivel 2 haciendo el perímetro del pentágono horizontal con 5 varillas largas  |
