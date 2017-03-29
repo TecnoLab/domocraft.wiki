@@ -128,11 +128,26 @@ Formar el decágono uniendo los vértices interiores de los triángulos anterior
 
 ![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-22.png)
 
+### Paso 6: Montaje del nivel 2 (I)
+
+Conectar 5 varillas cortas en las piezas pentagonales
+
+![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-23.png)
+
+### Paso 7: Montaje del nivel 2 (II)
+
+Completar los perímetros de los pentágonos laterales con 10 varillas largas
+
+![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-24.png)
+
+### Paso 8: Montaje del nivel 2 (III)
+
+Cerrar el nivel 2 haciendo el perímetro del pentágono horizontal con 5 varillas largas
+
+![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-25.png)
+
 |  Imagen  |  Descripción |
 |----------|--------------|
-| [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-23.png|width=300px]] | **Paso 6**: Conectar 5 varillas cortas en las piezas pentagonales |
-| [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-24.png|width=300px]] | **Paso 7**: Completar los perímetros de los pentágonos laterales con 10 varillas largas  |
-| [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-25.png|width=300px]] | **Paso 8**: Cerrar el nivel 2 haciendo el perímetro del pentágono horizontal con 5 varillas largas  |
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-17.png|width=300px]] | **Paso 9**: Terminar el domo conectando la clave hecha en el paso 1 |
 
 ## Descarga de Piezas y ficheros
