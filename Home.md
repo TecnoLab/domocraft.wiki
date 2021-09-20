@@ -180,7 +180,7 @@ Terminar el domo conectando la clave hecha en el paso 1
 
 ## Fotos
 
-| ¡[](https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-01.jpg)   | ![](https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-02.jpg)   |
+| ![](https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-01.jpg)   | ![](https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-02.jpg)   |
 |-----|-----|
 | ![](https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-03.jpg)   | ![](https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-04.jpg) |
 | ![](https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-05.jpg)    | ![](https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-06.jpg) |
