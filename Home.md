@@ -180,12 +180,12 @@ Terminar el domo conectando la clave hecha en el paso 1
 
 ## Fotos
 
-| [[https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-01.jpg|width=400px]]    | [[https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-02.jpg|width=400px]]    |
+| ¡[](https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-01.jpg)   | ![](https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-02.jpg)   |
 |-----|-----|
-| [[https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-03.jpg|width=400px]]    | [[https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-04.jpg|width=400px]] |
-| [[https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-05.jpg|width=400px]]    | [[https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-06.jpg|width=400px]] |
-| [[https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-07.jpg|width=400px]]    | [[https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-08.jpg|width=400px]] |
-| [[https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-09.jpg|width=400px]]    | [[https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-10.jpg|width=400px]] |
+| ![](https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-03.jpg)   | ![](https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-04.jpg) |
+| ![](https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-05.jpg)    | ![](https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-06.jpg) |
+| ![](https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-07.jpg)    | ![](https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-08.jpg) |
+| ![](https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-09.jpg)    | ![](https://github.com/TecnoLab/domocraft/raw/master/images/fotos/domo-foto-10.jpg) |
 
 # Autor
 
